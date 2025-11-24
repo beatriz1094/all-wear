@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("https://i.pinimg.com/736x/96/d9/3a/96d93a4837ebc1e0054f814a37a6a359.jpg") no-repeat center center;
+    background-size: cover;
+    color: #1a1a2e;
+  }
+  
+  header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1a1a2e;
+    color: #f5f2e7;
+    padding: 60px 0;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  
+  main {
+    margin-top: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .caixa-maior {
+    background-color: #f5f2e7;
+    border-radius: 20px;
+    padding: 30px;
+    width: 95%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+  }
+  
+  .caixa-maior:hover {
+    transform: translateY(-5px);
+  }
+  
+  .busca {
+    display: flex;
+    align-items: center;
+  }
+  
+  .input-cidade {
+    border: none;
+    outline: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 1rem;
+    background-color: #e4dac8;
+    color: #1a1a2e;
+    flex: 1;
+  }
+  
+  .botao-busca {
+    border: none;
+    outline: none;
+    padding: 12px;
+    border-radius: 50%;
+    background-color: #1a1a2e;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s;
+  }
+  
+  .botao-busca:hover {
+    background-color: #0f0f1d;
+  }
+  
+  .img-busca {
+    width: 20px;
+    filter: invert(100%);
+  }
+  
+  .cidade {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 25px;
+  }
+  
+  .temp {
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  .caixa-menor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    gap: 10px;
+  }
+  
+  .texto-previsao {
+    font-size: 1.1rem;
+    text-transform: capitalize;
+  }
+  
+  .umidade {
+    margin-top: 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .roupa {
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1a1a2e;
+  }
+
+  
